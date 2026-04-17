@@ -1,0 +1,4 @@
+D:/STM32/testcmake/Core/Src/main.c:66:7:update_robot_status	16	static
+D:/STM32/testcmake/Core/Src/main.c:80:5:main	16	static
+D:/STM32/testcmake/Core/Src/main.c:142:6:SystemClock_Config	88	static
+D:/STM32/testcmake/Core/Src/main.c:187:6:Error_Handler	4	static
